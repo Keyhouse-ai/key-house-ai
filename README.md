@@ -1,3 +1,4 @@
+
 # Key House AI
 
 Your Real Estate Decision Assistant — a modern Next.js 15 application with TypeScript, Tailwind CSS, and the App Router.
@@ -33,3 +34,4 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 - TypeScript
 - Tailwind CSS
 - React 19
+
